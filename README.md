@@ -15,12 +15,11 @@ Computer Science & Artificial Intelligence student at **Indira Gandhi Delhi Tech
 | Project | What it demonstrates |
 | --- | --- |
 | [SafeDrive](https://github.com/adharika4/safedrive-app) | Real-time driver drowsiness detection with a MobileNetV2 model, Flask API, and Next.js interface |
-| [EduEase](https://github.com/adharika4/EduEase) | AI-assisted learning materials from video, including simplified notes, audio, and flashcards |
 | [RetailFlow](https://github.com/adharika4/RetailFlow-Data-Engineering) | Python ETL, data validation, a SQLite star-schema warehouse, SQL analytics, and an HTML dashboard |
 | [SAHAS](https://github.com/adharika4/SAHAS) | Research-oriented data exploration and a prototype for studying human-trafficking patterns in India |
 | [DarshanMitr](https://github.com/adharika4/DarshanMitr) | Smart pilgrimage-management product concept focused on crowd information, queues, and accessibility |
 
-Project READMEs describe implementation status and known limitations; prototype features should not be interpreted as production-ready systems.
+Only projects I personally own or contributed to should appear in this portfolio. Project READMEs describe implementation status and known limitations; prototype features should not be interpreted as production-ready systems.
 
 ## Portfolio features
 
